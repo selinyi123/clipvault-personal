@@ -748,7 +748,10 @@ def test_populated_v6_upgrades_to_bounded_v7_reconciliation(tmp_path):
                 (NOW, 1),
             ).fetchall()
         )
-        assert "SEARCH obsidian_queue USING INDEX idx_obsidian_queue_claim_expiry" in lease_plan
+        assert (
+            "SEARCH obsidian_queue USING INDEX idx_obsidian_queue_claim_expiry" in lease_plan
+            or "SEARCH obsidian_queue USING COVERING INDEX idx_obsidian_queue_claim_expiry" in lease_plan
+        )
         assert "USE TEMP B-TREE" not in lease_plan
 
         queue = ObsidianQueueRepo(conn)
