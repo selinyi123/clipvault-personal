@@ -33,6 +33,13 @@
   statement that `v1.6.0` is unpublished or Issue #36 remains open is
   superseded by this note.
 
+## v2.0 dual-IME stability planning
+
+v2.0 stays planning/stability-only under the [dual-IME stability plan](STABILITY_PLAN_V2_0.md).
+That plan does not authorize implementation, version changes, signing, or release.
+A stable claim requires the dedicated v2.0 release-gate issue and its Owner/manual
+evidence; the v1.6.0 baseline reset does not satisfy those requirements.
+
 ## Current development note - 2026-07-23 / v1.6 clipboard privacy probe markers
 
 - The Windows manual clipboard privacy probe now generates a unique UTC marker
